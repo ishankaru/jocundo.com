@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Splatocracy: pie-throwing political satire | Jocundo</title>
+<meta name="description" content="Splatocracy is a pie-throwing political parody game for iPhone and iPad. Splat 38 cartoon caricatures, beat the clock and chase your best score.">
+<link rel="canonical" href="https://jocundo.com/games/splatocracy.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jocundo.com/games/splatocracy.html">
+<meta property="og:title" content="Splatocracy, a Jocundo game">
+<meta property="og:description" content="Politics is messy. Now it comes with whipped cream.">
+<meta property="og:image" content="https://jocundo.com/assets/og/splatocracy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#C8382E">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jocundo.com/games/splatocracy.html","url":"https://jocundo.com/games/splatocracy.html","name":"Splatocracy: pie-throwing political satire","datePublished":"2026-12-26","dateModified":"2026-12-26"},{"@type":"VideoGame","name":"Splatocracy","description":"Splatocracy is a pie-throwing political parody game for iPhone and iPad. Splat 38 cartoon caricatures, beat the clock and chase your best score.","image":"https://jocundo.com/assets/og/splatocracy.png","url":"https://jocundo.com/games/splatocracy.html","genre":["Arcade","Casual","Satire"],"gamePlatform":["iOS","iPadOS"],"operatingSystem":"iOS 15 or later","applicationCategory":"Game","playMode":"SinglePlayer","publisher":{"@type":"Organization","name":"Jocundo","url":"https://jocundo.com/"}},{"@type":"VideoObject","name":"Splatocracy trailer","description":"26 seconds of Splatocracy gameplay with the game's own synthetic parody voices.","thumbnailUrl":"https://jocundo.com/assets/splatocracy/poster.webp","contentUrl":"https://jocundo.com/assets/splatocracy/trailer.mp4","uploadDate":"2026-12-26T00:00:00-05:00","duration":"PT26S"}]}</script>
+<style>
+@font-face{font-family:'Fredoka';src:url('/assets/fonts/fredoka.woff2') format('woff2');
+  font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Hanken';src:url('/assets/fonts/hanken.woff2') format('woff2');
+  font-weight:400 800;font-style:normal;font-display:swap}
+
+:root{
+  --coral:#E85A50; --coral-deep:#C9463D; --gold:#F4A93A; --gold-soft:#F9C766;
+  --ink:#241E33; --ink-soft:#5F576F; --ground:#FEF8F6; --surface:#FFFFFF;
+  --dark:#241E33; --dark-2:#2E2540; --on-dark:#FDF2EC; --on-dark-soft:#C7BCD6;
+  --shadow:26 22 40; --gold-rgb:244 169 58;
+  --accent:#E85A50; --accent-rgb:232 90 80;
+  --display:'Fredoka',ui-rounded,system-ui,sans-serif;
+  --body:'Hanken','Hanken Grotesk',system-ui,sans-serif;
+  --step-1:clamp(.95rem,.9rem + .3vw,1.05rem);
+  --step0:clamp(1.06rem,1rem + .5vw,1.22rem);
+  --step1:clamp(1.4rem,1.2rem + 1vw,1.9rem);
+  --step2:clamp(1.9rem,1.5rem + 2vw,3rem);
+  --step3:clamp(2.6rem,1.9rem + 3.4vw,4.6rem);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ground);color:var(--ink);font-family:var(--body);
+  font-size:var(--step0);line-height:1.6;-webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;overflow-x:hidden;
+}
+a{color:var(--coral-deep);text-decoration:none;text-underline-offset:3px}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+img{max-width:100%;display:block}
+.vh{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.02;
+  letter-spacing:-.01em;text-wrap:balance}
+
+/* ---------- hero ---------- */
+.hero{position:relative;text-align:center;padding:clamp(3rem,6vh,6rem) 0 clamp(3.5rem,8vh,7rem);
+  overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% 0 auto 0;height:120%;z-index:0;
+  background:radial-gradient(58% 42% at 50% 30%,rgba(244,169,58,.28),transparent 70%),
+             radial-gradient(50% 40% at 50% 46%,rgba(232,90,80,.20),transparent 72%);
+  pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.mascot{width:clamp(128px,20vw,196px);height:auto;margin:0 auto;
+  filter:drop-shadow(0 18px 26px rgba(201,70,61,.30));
+  animation:bob 3.4s ease-in-out infinite;transform-origin:center bottom}
+.mascot-shadow{width:clamp(70px,11vw,108px);height:14px;margin:.4rem auto 1.6rem;
+  border-radius:50%;background:rgba(36,30,51,.16);filter:blur(4px);
+  animation:shsq 3.4s ease-in-out infinite}
+.hero-h1{margin:0;font-weight:inherit;line-height:0}
+.wordmark{width:clamp(258px,42vw,470px);height:auto;margin:0 auto}
+.tagline{font-family:var(--display);font-weight:600;font-size:var(--step2);
+  color:var(--coral-deep);margin-top:1.1rem;letter-spacing:-.015em}
+.lede{max-width:36ch;margin:1rem auto 0;color:var(--ink-soft);font-size:var(--step0)}
+.lede b{color:var(--ink);font-weight:700}
+.cue{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.7rem;padding:.55rem .7rem;
+  font-family:var(--display);font-weight:500;font-size:var(--step-1);color:var(--ink-soft)}
+.cue span{width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--ground);
+  display:grid;place-items:center;animation:nudge 1.8s ease-in-out infinite}
+
+/* ---------- games shelf ---------- */
+.shelf{padding:clamp(2.5rem,6vh,5rem) 0 clamp(3rem,7vh,6rem)}
+.shelf-head{text-align:center;margin-bottom:clamp(2rem,4vh,3.2rem)}
+.shelf-head h2{font-size:var(--step3);color:var(--ink)}
+.shelf-head h2 em{font-style:normal;color:var(--coral)}
+.shelf-head p{color:var(--ink-soft);margin-top:.7rem;font-size:var(--step0)}
+/* flex, not grid, so a ragged final row centers instead of orphaning left */
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(1.1rem,2.4vw,1.9rem)}
+.tile{flex:1 1 148px;max-width:178px;display:flex;flex-direction:column;
+  align-items:center;text-align:center;gap:.7rem}
+.tile .art{width:100%;aspect-ratio:1;border-radius:18px;overflow:hidden;
+  box-shadow:0 10px 22px -8px rgba(var(--shadow),.30),0 2px 5px rgba(var(--shadow),.10);
+  transition:transform .34s cubic-bezier(.22,1,.36,1),box-shadow .34s cubic-bezier(.22,1,.36,1);
+  will-change:transform}
+.tile .art img{width:100%;height:100%;object-fit:cover}
+.tile:hover .art,.tile:focus-visible .art{transform:translateY(-8px) rotate(-2.4deg) scale(1.03);
+  box-shadow:0 20px 34px -10px rgba(var(--shadow),.38),0 4px 10px rgba(var(--shadow),.14)}
+.tile .name{font-family:var(--display);font-weight:600;font-size:1.06rem;color:var(--ink);
+  letter-spacing:-.01em}
+.tile .hook{font-size:.82rem;line-height:1.35;color:var(--ink-soft);max-width:20ch}
+
+/* ---------- philosophy band ---------- */
+.creed{background:var(--dark);color:var(--on-dark);
+  background-image:radial-gradient(60% 80% at 82% 0%,rgba(244,169,58,.16),transparent 60%),
+                   radial-gradient(50% 70% at 8% 100%,rgba(232,90,80,.18),transparent 60%);
+  padding:clamp(3.5rem,9vh,7rem) 0}
+.creed h2{font-size:var(--step3);color:var(--on-dark)}
+.creed h2 em{font-style:normal;color:var(--gold-soft)}
+.creed .cols{display:grid;gap:clamp(1.4rem,4vw,3rem);margin-top:2.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.creed .col h3{font-size:var(--step1);color:var(--on-dark);margin-bottom:.5rem;
+  padding-top:1rem;border-top:2px solid rgba(249,199,102,.34)}
+.creed .col p{color:var(--on-dark-soft);font-size:var(--step-1);max-width:34ch}
+
+/* ---------- coming soon ---------- */
+.soon{text-align:center;padding:clamp(3.5rem,8vh,6.5rem) 0}
+.soon h2{font-size:var(--step2);color:var(--ink)}
+.soon p{color:var(--ink-soft);margin:.9rem auto 0;max-width:40ch}
+.stores{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center;margin-top:1.8rem}
+/* status badges, not buttons: no drop-shadow, hairline only, no tap affordance */
+.pill{font-family:var(--display);font-weight:600;font-size:var(--step-1);
+  padding:.6rem 1.1rem;border-radius:999px;background:var(--surface);color:var(--ink);
+  border:1px solid rgba(36,30,51,.12);display:inline-flex;gap:.5rem;align-items:center}
+.pill .soon-tag{font-family:var(--body);font-weight:700;font-size:.8rem;color:var(--ink);
+  background:rgba(var(--gold-rgb),.26);padding:.16rem .56rem;border-radius:999px;letter-spacing:.01em}
+.mailto{display:inline-block;font-family:var(--display);font-weight:600;
+  font-size:var(--step0);color:#fff;background:var(--coral);padding:.85rem 1.7rem;border-radius:999px;
+  box-shadow:0 12px 26px -10px rgba(201,70,61,.6);
+  transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s}
+.mailto:hover{text-decoration:none;transform:translateY(-3px);
+  box-shadow:0 18px 32px -10px rgba(201,70,61,.7)}
+.soon .mailto{margin-top:1.9rem}
+
+/* ---------- footer ---------- */
+footer{background:var(--dark);color:var(--on-dark-soft);
+  padding:clamp(3rem,6vh,4.6rem) 0 2.2rem;font-size:var(--step-1)}
+.fgrid{display:grid;gap:clamp(2rem,5vw,4rem);
+  grid-template-columns:minmax(220px,1fr) 1.7fr;align-items:start}
+.flogo{display:inline-block;border-radius:8px}
+.flogo img{width:148px;height:auto;opacity:.96}
+.fbrand .ftag{font-family:var(--display);font-weight:600;color:var(--on-dark);
+  font-size:var(--step0);margin:1rem 0 .9rem;letter-spacing:-.01em;max-width:24ch;line-height:1.22}
+.fbrand .fmail{display:inline-block;color:var(--gold-soft);font-weight:600;padding:.35rem 0}
+.fcols{display:grid;gap:clamp(1.4rem,3vw,2.6rem);grid-template-columns:2fr 1fr}
+.fh{font-family:var(--display);font-weight:600;color:var(--on-dark);font-size:.82rem;
+  letter-spacing:.06em;text-transform:uppercase;margin-bottom:.9rem;opacity:.72}
+.flist{list-style:none;padding:0;margin:0}
+.fgames{columns:2;column-gap:1.6rem}
+.flist li{break-inside:avoid}
+.flist a{display:inline-block;color:var(--on-dark-soft);font-weight:500;padding:.32rem 0}
+.flist a:hover{color:var(--on-dark);text-decoration:none}
+.fbottom{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;
+  align-items:center;margin-top:clamp(2rem,4vh,3.2rem);padding-top:1.4rem;
+  border-top:1px solid rgba(255,255,255,.10);font-size:.82rem;font-family:var(--display);opacity:.72}
+
+/* ================= game page ================= */
+.gnav{position:sticky;top:0;z-index:20;background:rgba(254,248,246,.86);
+  backdrop-filter:saturate(1.1) blur(8px);border-bottom:1px solid rgba(36,30,51,.08)}
+.gnav .wrap{display:flex;align-items:center;justify-content:space-between;
+  padding:.5rem 0}
+.gnav .home{display:inline-flex;align-items:center;padding:.55rem .2rem}
+.gnav .home img{height:26px;width:auto}
+.gnav .back{font-family:var(--display);font-weight:600;font-size:var(--step-1);
+  color:var(--ink);display:inline-flex;align-items:center;gap:.45rem;padding:.65rem .2rem}
+.gnav .back:hover{color:var(--coral-deep);text-decoration:none}
+
+.gpage{--wash:rgba(var(--accent-rgb),.16)}
+.ghero{position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vh,4.6rem) 0 clamp(2.6rem,6vh,4.4rem)}
+.ghero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(64% 52% at 78% 20%,var(--wash),transparent 68%),
+            radial-gradient(50% 46% at 12% 92%,rgba(var(--accent-rgb),.10),transparent 70%)}
+.ghero .wrap{position:relative;z-index:1}
+.ghero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,5vw,4rem);
+  align-items:center}
+.gkicker{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--display);
+  font-weight:600;font-size:.82rem;letter-spacing:.02em;color:var(--ink);
+  background:rgba(var(--accent-rgb),.16);padding:.32rem .8rem;border-radius:999px}
+.gkicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+.ghero-copy h1{font-size:clamp(2.7rem,1.9rem + 3.6vw,4.4rem);color:var(--ink);
+  margin:1rem 0 .2rem;letter-spacing:-.02em}
+.gtag{font-family:var(--display);font-weight:500;font-size:var(--step1);
+  color:var(--coral-deep);margin-bottom:1rem}
+.gwhat{max-width:46ch;color:var(--ink);font-size:var(--step0)}
+.ghero-copy .mailto{margin-top:1.7rem}
+.ghero-shot{display:flex;justify-content:center}
+
+.phone{position:relative;width:min(288px,72vw);
+  background:linear-gradient(160deg,#2a2336,#141018);border-radius:40px;padding:11px;
+  box-shadow:0 30px 60px -18px rgba(var(--accent-rgb),.5),
+             0 18px 40px -20px rgba(26,22,40,.6),
+             inset 0 0 0 1.5px rgba(255,255,255,.06);
+  transform:rotate(2.2deg);transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.phone:hover{transform:rotate(0deg) translateY(-6px)}
+.phone::before{content:"";position:absolute;top:15px;left:50%;transform:translateX(-50%);
+  width:70px;height:7px;border-radius:99px;background:rgba(255,255,255,.16);z-index:2}
+/* screen is the true 720x1280 game canvas, shown whole (no crop) */
+.phone img{width:100%;height:auto;aspect-ratio:720/1280;object-fit:cover;
+  border-radius:30px;display:block}
+
+/* ---------- how to play ---------- */
+.ghow{padding:clamp(2.4rem,6vh,4.6rem) 0}
+.ghow .wrap{max-width:760px}
+.ghow h2{font-size:var(--step2);color:var(--ink);text-align:center}
+.steps{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1rem}
+.steps li{display:flex;gap:1rem;align-items:flex-start;background:var(--surface);
+  padding:1.05rem 1.25rem;border-radius:16px;
+  box-shadow:0 8px 20px -12px rgba(var(--shadow),.28)}
+.steps li .n{flex:none;width:2rem;height:2rem;border-radius:50%;
+  background:rgba(var(--accent-rgb),.16);color:var(--ink);font-family:var(--display);
+  font-weight:600;font-size:1.02rem;display:grid;place-items:center}
+.steps li p{color:var(--ink);font-size:var(--step0);padding-top:.12rem}
+.gfeel{margin:2.2rem auto 0;max-width:34ch;text-align:center;font-family:var(--display);
+  font-weight:500;font-size:var(--step1);color:var(--ink);line-height:1.28}
+.gfeel::before{content:"";display:block;width:44px;height:3px;border-radius:3px;
+  background:var(--accent);margin:0 auto 1.1rem}
+
+/* ---------- more games strip ---------- */
+.gmore{padding:clamp(2.4rem,6vh,4.4rem) 0 clamp(3rem,7vh,5rem);
+  background:linear-gradient(180deg,transparent,rgba(var(--accent-rgb),.05))}
+.gmore h2{font-size:var(--step1);color:var(--ink);text-align:center;margin-bottom:2rem}
+.gmore h2 em{font-style:normal;color:var(--coral)}
+
+/* ---------- motion ---------- */
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-16px) rotate(1.5deg)}}
+@keyframes shsq{0%,100%{transform:scaleX(1);opacity:.16}50%{transform:scaleX(.78);opacity:.10}}
+@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+/* Reveals ENHANCE an already-visible default: content is opacity:1 unless the
+   viewer accepts motion, so a headless/paused render never ships blank. */
+@media (prefers-reduced-motion:no-preference){
+  .tile{opacity:0;animation:rise .6s cubic-bezier(.22,1,.36,1) both}
+  .hero .wrap>*{opacity:0;animation:rise .7s cubic-bezier(.22,1,.36,1) both}
+  .hero .mascot{animation:rise .7s cubic-bezier(.22,1,.36,1) both,bob 3.4s ease-in-out 1s infinite}
+  .hero .wrap>*:nth-child(1){animation-delay:.05s}
+  .hero .wrap>*:nth-child(2){animation-delay:.12s}
+  .hero .wrap>*:nth-child(3){animation-delay:.2s}
+  .hero .wrap>*:nth-child(4){animation-delay:.3s}
+  .hero .wrap>*:nth-child(5){animation-delay:.4s}
+  .hero .wrap>*:nth-child(6){animation-delay:.5s}
+  .ghero-copy>*{opacity:0;animation:rise .7s cubic-bezier(.22,1,.36,1) both}
+  .ghero-copy>*:nth-child(1){animation-delay:.04s}
+  .ghero-copy>*:nth-child(2){animation-delay:.1s}
+  .ghero-copy>*:nth-child(3){animation-delay:.18s}
+  .ghero-copy>*:nth-child(4){animation-delay:.26s}
+  .ghero-copy>*:nth-child(5){animation-delay:.34s}
+  .phone{opacity:0;animation:rise .8s cubic-bezier(.22,1,.36,1) .2s both}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+/* stack the game hero for the whole portrait-tablet range, not just phones */
+@media (max-width:900px){
+  .ghero-grid{grid-template-columns:1fr;text-align:center}
+  .gkicker{margin-inline:auto}
+  .gwhat{margin-inline:auto}
+  .ghero-shot{order:-1}
+}
+@media (max-width:640px){
+  .fgrid{grid-template-columns:1fr;gap:2.2rem}
+  .fbottom{justify-content:center;text-align:center}
+}
+@media (max-width:560px){
+  .tile{flex:1 1 132px;max-width:168px}
+  .tile .hook{display:none}
+}
+
+/* ---------- Splatocracy page ---------- */
+.ssec{padding:clamp(2.4rem,6vh,4.6rem) 0}
+.ssec h2{font-size:var(--step2);color:var(--ink);text-align:center}
+.ssec .narrow{max-width:760px;margin-inline:auto}
+.ssec .narrow p{margin-top:1rem}
+.trailer{display:block;width:min(320px,78vw);height:auto;aspect-ratio:886/1920;margin:1.8rem auto 0;border-radius:30px;
+  background:#141018;box-shadow:0 30px 60px -18px rgba(var(--accent-rgb),.5)}
+.note{color:var(--ink-soft);font-size:var(--step-1);text-align:center}
+.shots{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x proximity;padding:1.8rem 4vw 1.4rem;margin:0;list-style:none}
+.shots li{flex:none;width:min(240px,62vw);scroll-snap-align:center}
+.shots img{width:100%;height:auto;border-radius:20px;box-shadow:0 12px 26px -12px rgba(var(--shadow),.45)}
+.perks{margin:1.4rem 0 0;padding-left:1.2rem;display:grid;gap:.6rem}
+.facts{width:100%;border-collapse:collapse;margin-top:1.6rem;font-size:var(--step-1)}
+.facts th,.facts td{text-align:left;vertical-align:top;padding:.7rem .4rem;border-bottom:1px solid rgba(36,30,51,.12)}
+.facts th{width:34%;font-family:var(--display);font-weight:600}
+.ssec .narrow a{text-decoration:underline}
+</style>
+</head>
+<body class="gpage" style="--accent:#C8382E;--accent-rgb:200 56 46">
+
+<nav class="gnav" id="top">
+  <div class="wrap">
+    <a class="home" href="../" aria-label="Jocundo home">
+      <img src="../assets/wordmark.png" width="1000" height="222" alt="Jocundo"></a>
+    <a class="back" href="../#games"><span aria-hidden="true">&#8592;</span> all games</a>
+  </div>
+</nav>
+
+<main>
+  <section class="ghero">
+    <div class="wrap ghero-grid">
+      <div class="ghero-copy">
+        <span class="gkicker">Jocundo game</span>
+        <h1>Splatocracy</h1>
+        <p class="gtag">Politics is messy. Now it comes with whipped cream.</p>
+        <p class="gwhat">Splatocracy is a pie-throwing political parody game for iPhone and iPad, with 38 cartoon caricatures from the Americas, Europe and Asia. Pull back, let go, SPLAT. Every hit buys you seconds, every target fights back, and there is always time for just one more round.</p>
+        <a class="mailto" href="mailto:hello@jocundo.com?subject=Tell%20me%20when%20Splatocracy%20launches">Get notified &#8594;</a>
+      </div>
+      <div class="ghero-shot">
+        <div class="phone" data-game="splatocracy" data-name="Splatocracy" data-url="splatocracy" data-acc="C8382E">
+          <img class="poster" src="../assets/shots/splatocracy.webp" width="660" height="1173"
+               alt="Splatocracy gameplay: a pie lands on a cartoon caricature at a lectern">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ghow">
+    <div class="wrap">
+      <h2>How to play</h2>
+      <ol class="steps">
+        <li><span class="n" aria-hidden="true">1</span><p>Pick a target from the carousel and tap Play.</p></li>
+        <li><span class="n" aria-hidden="true">2</span><p>Drag back from the bottom of the screen and let go to throw.</p></li>
+        <li><span class="n" aria-hidden="true">3</span><p>Keep landing hits to keep the clock alive. Chain them for combos and a Pie Frenzy.</p></li>
+      </ol>
+      <p class="gfeel">One second left. One pie in the air. Your best score on the line.</p>
+    </div>
+  </section>
+
+  <!-- splat:start -->
+  <section class="ssec" id="trailer">
+    <div class="wrap">
+      <h2>Watch it splat.</h2>
+      <video class="trailer" controls playsinline preload="none" width="540" height="1170" poster="../assets/splatocracy/poster.webp" aria-label="Splatocracy trailer, 26 seconds, captioned on screen">
+        <source src="../assets/splatocracy/trailer.mp4" type="video/mp4">
+      </video>
+      <p class="note" style="margin-top:1rem">Real gameplay. All voices are synthetic parody performances.</p>
+    </div>
+  </section>
+
+  <section class="ssec" id="screenshots" style="padding-inline:0">
+    <h2>See who gets it.</h2>
+      <ul class="shots" tabindex="0" aria-label="Splatocracy screenshots">
+        <li><img src="../assets/splatocracy/shot-1.webp" width="600" height="1300" loading="lazy" alt="A pie lands on a cartoon Joe Biden at a press room lectern"></li>
+        <li><img src="../assets/splatocracy/shot-2.webp" width="600" height="1300" loading="lazy" alt="The target picker with 38 cartoon caricatures"></li>
+        <li><img src="../assets/splatocracy/shot-3.webp" width="600" height="1300" loading="lazy" alt="A cartoon Donald Trump hides behind a brick wall as a pie hits it"></li>
+        <li><img src="../assets/splatocracy/shot-4.webp" width="600" height="1300" loading="lazy" alt="A cartoon Boris Johnson hit by a tomato with two seconds left"></li>
+        <li><img src="../assets/splatocracy/shot-5.webp" width="600" height="1300" loading="lazy" alt="A cartoon Giorgia Meloni hit by a pie during a three-hit combo"></li>
+        <li><img src="../assets/splatocracy/shot-6.webp" width="600" height="1300" loading="lazy" alt="Voice Preview, labeled as a synthetic parody voice"></li>
+        <li><img src="../assets/splatocracy/shot-7.webp" width="600" height="1300" loading="lazy" alt="The results screen with score, accuracy and best combo"></li>
+      </ul>
+  </section>
+
+  <section class="ssec">
+    <div class="wrap"><div class="narrow">
+      <h2>Why you will keep throwing</h2>
+      <p>Every hit buys you precious seconds. Every miss lets them slip away. The longer you survive, the faster your target moves and the wilder it gets. It is silly, addictive, edge-of-your-seat fun that can keep you entertained for hours.</p>
+      <ul class="perks">
+        <li><strong>One finger is all you need.</strong> Learn it in seconds, chase your best score forever.</li>
+        <li><strong>Pie Frenzy!</strong> Land five in a row and let the pies fly.</li>
+        <li><strong>Trick shots.</strong> Bounce a pie off the lectern to win extra time.</li>
+        <li><strong>Targets that fight back</strong> with brick walls, aides, filibusters and Venn diagrams.</li>
+        <li><strong>860 spoken lines,</strong> from famous public remarks to freshly splatted comebacks.</li>
+        <li><strong>Pies, tomatoes and rubber chickens.</strong> Obviously, rubber chickens.</li>
+      </ul>
+    </div></div>
+  </section>
+
+  <section class="ssec">
+    <div class="wrap"><div class="narrow">
+      <h2>Quick facts</h2>
+      <table class="facts">
+        <tr><th scope="row">What it is</th><td>Political parody and satire, arcade style</td></tr>
+        <tr><th scope="row">Plays on</th><td>iPhone and iPad, iOS 15 or later</td></tr>
+        <tr><th scope="row">Characters</th><td>38 cartoon caricatures from the Americas, Europe and Asia</td></tr>
+        <tr><th scope="row">Spoken lines</th><td>760 original fictional reactions and 100 short excerpts from public remarks</td></tr>
+        <tr><th scope="row">Price</th><td>Free, with no ads and no in-app purchases</td></tr>
+        <tr><th scope="row">Privacy</th><td>No account, no data collected, plays offline</td></tr>
+      </table>
+      <p class="note">Figures counted from version 1.0 of the game, checked December 2026. Page published and updated <time datetime="2026-12-26">26 December 2026</time>.</p>
+    </div></div>
+  </section>
+
+  <section class="ssec" id="satire">
+    <div class="wrap"><div class="narrow">
+      <h2>All in good fun</h2>
+      <p>Splatocracy is parody and satire, made with a wink and with respect. It is friendly slapstick: nobody gets hurt, everybody gets creamed, and every target bounces back for the next round. The game supports no candidate, party or cause, and it pokes fun at every side.</p>
+      <p>All voices are synthetic parody performances, not recordings of the people portrayed. The game combines readings of sourced excerpts with original fictional reactions. None of the people caricatured are affiliated with the game or have endorsed it.</p>
+      <p>See the <a href="splatocracy-credits.html">voice credits</a>, <a href="/privacy.html">Privacy Policy</a>, <a href="/terms.html">Terms of Use</a> and <a href="/support.html">support page</a>.</p>
+    </div></div>
+  </section>
+  <!-- splat:end -->
+
+  <section class="gmore">
+    <div class="wrap">
+      <h2>More from <em>the shelf.</em></h2>
+      <div class="grid">
+<a class="tile" href="caboose.html" style="animation-delay:0.00s" aria-label="Caboose: drag a mine train; your own tail is the danger"><span class="art"><img src="../assets/games/caboose.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Caboose</span><span class="hook">drag a mine train; your own tail is the danger</span></a>
+<a class="tile" href="bothhands.html" style="animation-delay:0.03s" aria-label="BothHands: one ball, two paddles, both of them you"><span class="art"><img src="../assets/games/ambi.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">BothHands</span><span class="hook">one ball, two paddles, both of them you</span></a>
+<a class="tile" href="bothhands-duo.html" style="animation-delay:0.06s" aria-label="BothHands Duo: two phones, one Wi-Fi duel"><span class="art"><img src="../assets/games/duo.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">BothHands Duo</span><span class="hook">two phones, one Wi-Fi duel</span></a>
+<a class="tile" href="switchback.html" style="animation-delay:0.09s" aria-label="Switchback: hop the trail, stomp the boulders"><span class="art"><img src="../assets/games/switchback.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Switchback</span><span class="hook">hop the trail, stomp the boulders</span></a>
+<a class="tile" href="skoosh.html" style="animation-delay:0.12s" aria-label="Skoosh!: boop meteors into each other"><span class="art"><img src="../assets/games/boop.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Skoosh!</span><span class="hook">boop meteors into each other</span></a>
+<a class="tile" href="shadowline.html" style="animation-delay:0.15s" aria-label="Shadowline: read your shadow to thread the gap"><span class="art"><img src="../assets/games/shadowline.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Shadowline</span><span class="hook">read your shadow to thread the gap</span></a>
+<a class="tile" href="overbird.html" style="animation-delay:0.18s" aria-label="Overbird: flap duels: the higher bird wins"><span class="art"><img src="../assets/games/overbird.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Overbird</span><span class="hook">flap duels: the higher bird wins</span></a>
+<a class="tile" href="softfall.html" style="animation-delay:0.21s" aria-label="Softfall: land gently or lose it all"><span class="art"><img src="../assets/games/featherfall.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Softfall</span><span class="hook">land gently or lose it all</span></a>
+<a class="tile" href="mothfall.html" style="animation-delay:0.24s" aria-label="Mothfall: weave a moth through the sparks"><span class="art"><img src="../assets/games/mothfall.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Mothfall</span><span class="hook">weave a moth through the sparks</span></a>
+<a class="tile" href="tumbledown.html" style="animation-delay:0.27s" aria-label="Tumbledown Expedition: 24 levels down four collapsing temples"><span class="art"><img src="../assets/games/tumbledown.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Tumbledown</span><span class="hook">24 levels down four collapsing temples</span></a>
+<a class="tile" href="rimward.html" style="animation-delay:0.30s" aria-label="Rimward: orbit the rim of a glowing tide pool"><span class="art"><img src="../assets/games/rimward.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Rimward</span><span class="hook">orbit the rim of a glowing tide pool</span></a>
+<a class="tile" href="gobbin.html" style="animation-delay:0.33s" aria-label="Gobbin: route a hungry goblin past the knights"><span class="art"><img src="../assets/games/gobbin.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Gobbin</span><span class="hook">route a hungry goblin past the knights</span></a>
+<a class="tile" href="kessler.html" style="animation-delay:0.36s" aria-label="Kessler: one thruster, gravity, your own debris"><span class="art"><img src="../assets/games/kessler.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Kessler</span><span class="hook">one thruster, gravity, your own debris</span></a>
+<a class="tile" href="quillball.html" style="animation-delay:0.39s" aria-label="Quillball: draw ink, ricochet the ball"><span class="art"><img src="../assets/games/quillball.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Quillball</span><span class="hook">draw ink, ricochet the ball</span></a>
+<a class="tile" href="barnswallow.html" style="animation-delay:0.42s" aria-label="Barnswallow: your altitude is your aim"><span class="art"><img src="../assets/games/barnstorm.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Barnswallow</span><span class="hook">your altitude is your aim</span></a>
+<a class="tile" href="knead.html" style="animation-delay:0.45s" aria-label="Knead: squish, breathe, ride the wave"><span class="art"><img src="../assets/games/knead.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Knead</span><span class="hook">squish, breathe, ride the wave</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="soon">
+    <div class="wrap">
+      <h2>Coming soon to your pocket.</h2>
+      <p>The games are heading to the App Store and Google Play, the first of many things. Want a nudge when they land?</p>
+      <div class="stores">
+        <span class="pill">App Store <span class="soon-tag">soon</span></span>
+        <span class="pill">Google Play <span class="soon-tag">soon</span></span>
+      </div>
+      <a class="mailto" href="mailto:hello@jocundo.com?subject=Tell%20me%20when%20Jocundo%20launches">Say hello &#8594;</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <div class="fbrand">
+      <a class="flogo" href="/" aria-label="Jocundo, home">
+        <img src="/assets/wordmark.png" width="1000" height="222" alt="Jocundo"></a>
+      <p class="ftag">Software, made joyful. An app studio, starting with games.</p>
+      <a class="fmail" href="mailto:hello@jocundo.com?subject=Hello%20Jocundo">hello@jocundo.com</a>
+    </div>
+    <div class="fcols">
+      <nav aria-label="All games">
+        <h2 class="fh">Games</h2>
+        <ul class="flist fgames">
+          <li><a href="/games/caboose.html">Caboose</a></li>
+          <li><a href="/games/bothhands.html">BothHands</a></li>
+          <li><a href="/games/bothhands-duo.html">BothHands Duo</a></li>
+          <li><a href="/games/switchback.html">Switchback</a></li>
+          <li><a href="/games/skoosh.html">Skoosh!</a></li>
+          <li><a href="/games/shadowline.html">Shadowline</a></li>
+          <li><a href="/games/overbird.html">Overbird</a></li>
+          <li><a href="/games/softfall.html">Softfall</a></li>
+          <li><a href="/games/mothfall.html">Mothfall</a></li>
+          <li><a href="/games/tumbledown.html">Tumbledown</a></li>
+          <li><a href="/games/tumbledown-duo.html">Tumbledown Duo</a></li>
+          <li><a href="/games/rimward.html">Rimward</a></li>
+          <li><a href="/games/gobbin.html">Gobbin</a></li>
+          <li><a href="/games/kessler.html">Kessler</a></li>
+          <li><a href="/games/quillball.html">Quillball</a></li>
+          <li><a href="/games/barnswallow.html">Barnswallow</a></li>
+          <li><a href="/games/knead.html">Knead</a></li>
+          <li><a href="/games/splatocracy.html">Splatocracy</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Studio">
+        <h2 class="fh">Studio</h2>
+        <ul class="flist">
+          <li><a href="/#games">All games</a></li>
+          <li><a href="mailto:hello@jocundo.com?subject=Hello%20Jocundo">Say hello</a></li>
+          <li><a href="/support.html">Support</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/terms.html">Terms of Use</a></li>
+          <li><a href="/dmca.html">Copyright / DMCA</a></li>
+          <li><a class="backtop" href="#top">Back to top &#8593;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <div class="wrap fbottom">
+    <span>&#169; 2026 Jocundo</span>
+    <span>Made with joy in New Jersey</span>
+  </div>
+</footer>
+<script src="/assets/store.js" defer></script>
+</body>
+</html>

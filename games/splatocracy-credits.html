@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Splatocracy voice credits | Jocundo</title>
+<meta name="description" content="How the synthetic parody voices in Splatocracy were made, with credits and licenses for the 31 public speech recordings used as references.">
+<link rel="canonical" href="https://jocundo.com/games/splatocracy-credits.html">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Fredoka';src:url('/assets/fonts/fredoka.woff2') format('woff2');font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Hanken';src:url('/assets/fonts/hanken.woff2') format('woff2');font-weight:400 800;font-style:normal;font-display:swap}
+:root{
+  --coral:#E85A50; --coral-deep:#C9463D; --gold:#F4A93A;
+  --ink:#241E33; --ink-soft:#5F576F; --ground:#FEF8F6; --surface:#FFFFFF;
+  --dark:#241E33; --on-dark:#FDF2EC; --on-dark-soft:#C7BCD6; --line:rgba(36,30,51,.12);
+  --display:'Fredoka',ui-rounded,system-ui,sans-serif;
+  --body:'Hanken','Hanken Grotesk',system-ui,sans-serif;
+}
+:root:not([data-theme="light"]){
+  @media (prefers-color-scheme:dark){
+    --ink:#F3EEF7; --ink-soft:#B7AEC6; --ground:#181320; --surface:#211A2E; --line:rgba(255,255,255,.12);
+  }
+}
+:root[data-theme="dark"]{--ink:#F3EEF7; --ink-soft:#B7AEC6; --ground:#181320; --surface:#211A2E; --line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);line-height:1.65;
+  font-size:clamp(1rem,.96rem + .3vw,1.12rem);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--coral-deep);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(760px,92vw);margin-inline:auto;padding:clamp(2.5rem,6vh,5rem) 0 4rem}
+header.top{border-bottom:1px solid var(--line);background:var(--surface)}
+header.top .wrap{padding:.7rem 0;display:flex;align-items:center;justify-content:space-between}
+header.top img{height:26px;width:auto;display:block}
+header.top a.back{font-family:var(--display);font-weight:600;font-size:.95rem;color:var(--ink)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(2rem,1.5rem + 2vw,3rem);letter-spacing:-.02em;
+  line-height:1.05;margin-bottom:.5rem;text-wrap:balance}
+.updated{color:var(--ink-soft);font-size:.95rem;margin-bottom:2.2rem}
+h2{font-family:var(--display);font-weight:600;font-size:clamp(1.3rem,1.1rem + .8vw,1.7rem);
+  letter-spacing:-.01em;margin:2.4rem 0 .7rem}
+p{margin:0 0 1rem;max-width:70ch}
+ul{margin:0 0 1rem 1.2rem;padding:0}
+li{margin:.35rem 0;max-width:68ch}
+strong{color:var(--ink);font-weight:700}
+.lead{font-size:1.1em}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;margin:1.2rem 0}
+footer{border-top:1px solid var(--line);color:var(--ink-soft);font-size:.9rem;font-family:var(--display)}
+footer .wrap{padding:1.6rem 0}
+footer nav.legal{margin-bottom:.6rem}
+footer nav.legal a{color:var(--ink);font-weight:600}
+.tw{overflow-x:auto;margin:1.2rem 0}table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:.55rem .5rem;border-bottom:1px solid var(--line)}th{font-family:var(--display);font-weight:600}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="/" aria-label="Jocundo home"><img src="/assets/wordmark.png" width="1000" height="222" alt="Jocundo"></a>
+    <a class="back" href="/">&#8592; Home</a>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Splatocracy voice credits</h1>
+  <p class="updated">Last updated <time datetime="2026-12-26">26 December 2026</time></p>
+
+  <p class="lead">Every voice in <a href="/games/splatocracy.html">Splatocracy</a> is computer-generated for parody. No recording of any person portrayed is in the game.</p>
+
+  <h2>How the voices were made</h2>
+  <p>I generated all 860 spoken lines with speech synthesis software. For 31 of the 38 characters, a public speech recording was used as a reference for the synthetic voice. The other seven use synthetic voices made without one of the recordings below.</p>
+  <p>The performances are satire. 760 lines are original fictional reactions that nobody said, and 100 are synthetic readings of short excerpts from public remarks.</p>
+
+  <h2>Reference recordings</h2>
+  <p>Thank you to the people and organizations that published these recordings. Each one was cut into short samples and used as a voice reference to generate new speech. The recordings themselves are not included in the game.</p>
+  <div class="tw"><table>
+    <thead><tr><th scope="col">Character</th><th scope="col">Recording credit and source</th><th scope="col">License or status at the source</th></tr></thead>
+    <tbody>
+    <tr><td>Donald Trump</td><td><a href="https://commons.wikimedia.org/wiki/File:Donald_Trump_voice.ogg" rel="noopener">Trump White House Archived</a></td><td>Public domain</td></tr>
+    <tr><td>Joe Biden</td><td><a href="https://commons.wikimedia.org/wiki/File:Joe_Biden_speaks_on_U.S._withdrawal_from_Afghanistan_and_the_fall_of_Kabul.ogg" rel="noopener">&#x27;The White House&#x27; official governmental YouTube Channel</a></td><td>Public domain</td></tr>
+    <tr><td>Boris Johnson</td><td><a href="https://commons.wikimedia.org/wiki/File:Prime_Minister_Boris_Johnson%27s_Brexit_Address_to_the_Nation.ogg" rel="noopener">Boris Johnson</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Kamala Harris</td><td><a href="https://commons.wikimedia.org/wiki/File:Kamala_Harris_speaks_on_the_Americans_with_Disabilities_Act.ogg" rel="noopener">The White House YouTube Channel</a></td><td>Public domain</td></tr>
+    <tr><td>Barack Obama</td><td><a href="https://commons.wikimedia.org/wiki/File:President_Obama_on_the_death_of_Osama_bin_Laden.ogg" rel="noopener">Obama White House Archives</a></td><td>Public domain</td></tr>
+    <tr><td>Hillary Clinton</td><td><a href="https://commons.wikimedia.org/wiki/File:Hillary_Clinton_voice.ogg" rel="noopener">VOA</a></td><td>Public domain</td></tr>
+    <tr><td>Bernie Sanders</td><td><a href="https://commons.wikimedia.org/wiki/File:Bernie_Sanders_speaks_out_in_opposition_to_the_Iraq_War.ogg" rel="noopener">C-Span</a></td><td>Public domain</td></tr>
+    <tr><td>Justin Trudeau</td><td><a href="https://commons.wikimedia.org/wiki/File:Justin_Trudeau_voice.ogg" rel="noopener">Justin Trudeau – Prime Minister of Canada</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Javier Milei</td><td><a href="https://commons.wikimedia.org/wiki/File:Javier_Milei%27s_speech_November_2024..opus" rel="noopener">Javier Milei</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Emmanuel Macron</td><td><a href="https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_voice_sample.oga" rel="noopener">Ministère de l&#x27;Europe et des Affaires étrangères</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Giorgia Meloni</td><td><a href="https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_-_Giorno_della_Libert%C3%A0.ogg" rel="noopener">palazzochigi</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Angela Merkel</td><td><a href="https://commons.wikimedia.org/wiki/File:Angela_Merkel_speaking_%28Excerpts%29_2009-09-04.ogg" rel="noopener">Outanxio</a></td><td>Public domain</td></tr>
+    <tr><td>Liz Truss</td><td><a href="https://commons.wikimedia.org/wiki/File:Liz_Truss%27s_first_speech_as_prime_minister.ogg" rel="noopener">Liz Truss</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Narendra Modi</td><td><a href="https://commons.wikimedia.org/wiki/File:Narendra_Modi_voice.ogg" rel="noopener">Narendra Modi</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Imran Khan</td><td><a href="https://commons.wikimedia.org/wiki/File:Prime_Minister_Imran_Khan_calls_for_global_debt_relief%2C_April_2020.webm" rel="noopener">Imran Khan</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Mamata Banerjee</td><td><a href="https://commons.wikimedia.org/wiki/File:Mamata_Banerjee_Oath_of_Office.ogg" rel="noopener">M. K. Narayanan and Mamata Banerjee, recorded by Avenue X at Cicero</a></td><td><a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a></td></tr>
+    <tr><td>Alexandria Ocasio-Cortez</td><td><a href="https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez_on_Economic_Disparity.ogg" rel="noopener">United States House of Representatives Select Committee on Economic Disparity and Fairness in Growth</a></td><td>Public domain</td></tr>
+    <tr><td>Nancy Pelosi</td><td><a href="https://commons.wikimedia.org/wiki/File:Speaker_Nancy_Pelosi_Pays_Tribute_to_Ambassador_Richard_Holbrooke.ogg" rel="noopener">United States House of Representatives</a></td><td>Public domain</td></tr>
+    <tr><td>Mitch McConnell</td><td><a href="https://commons.wikimedia.org/wiki/File:Senate_Majority_Leader_Mitch_McConnell_on_Bipartisanship_in_his_First_Speech_as_Floor_Leader.ogg" rel="noopener">United States Senate</a></td><td>Public domain</td></tr>
+    <tr><td>Ted Cruz</td><td><a href="https://commons.wikimedia.org/wiki/File:Ted_Cruz_commemorates_Juneteenth.ogg" rel="noopener">Senator Ted Cruz Official Governmental YouTube Channel</a></td><td>Public domain</td></tr>
+    <tr><td>Ron DeSantis</td><td><a href="https://commons.wikimedia.org/wiki/File:Ron_DeSantis_on_the_death_of_Fidel_Castro.ogg" rel="noopener">C-SPAN</a></td><td>Public domain</td></tr>
+    <tr><td>JD Vance</td><td><a href="https://commons.wikimedia.org/wiki/File:JD_Vance_speaks_on_the_technological_impact_of_artificial_intelligence.wav" rel="noopener">The White House</a></td><td>Public domain</td></tr>
+    <tr><td>Gavin Newsom</td><td><a href="https://commons.wikimedia.org/wiki/File:Gavin_Newsom_voice%2C_2014.ogg" rel="noopener">California Democratic Party</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>John Fetterman</td><td><a href="https://commons.wikimedia.org/wiki/File:John_Fetterman_remarks_at_Senate_Agriculture_Committee_hearing_on_food_assistance.ogg" rel="noopener">John Fetterman</a></td><td>Public domain</td></tr>
+    <tr><td>Nigel Farage</td><td><a href="https://commons.wikimedia.org/wiki/File:Nigel_Farage_speaks_in_European_Parliament_debate.oga" rel="noopener">European Commission</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Rishi Sunak</td><td><a href="https://commons.wikimedia.org/wiki/File:Rishi_Sunak%27s_first_speech_as_prime_minister.ogg" rel="noopener">Rishi Sunak</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Keir Starmer</td><td><a href="https://commons.wikimedia.org/wiki/File:Keir_Starmer%27s_first_speech_as_prime_minister.ogg" rel="noopener">Keir Starmer</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Jeremy Corbyn</td><td><a href="https://commons.wikimedia.org/wiki/File:Jeremy_Corbyn_on_proportional_representation.ogg" rel="noopener">Middle East Treaty Organization (METO)</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Marine Le Pen</td><td><a href="https://commons.wikimedia.org/wiki/File:H%C3%A9nin-Beaumont_-_Marine_Le_Pen_au_Parlement_des_Invisibles_le_dimanche_15_avril_2012_%28E%29.ogv" rel="noopener">Jérémy-Günther-Heinz Jähnick</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    <tr><td>Olaf Scholz</td><td><a href="https://www.bundesregierung.de/breg-de/mediathek/kanzler-kompakt-syrien-2324766?view=detail" rel="noopener">Presse- und Informationsamt der Bundesregierung</a></td><td>Official speech</td></tr>
+    <tr><td>Luiz Inácio Lula da Silva</td><td><a href="https://commons.wikimedia.org/wiki/File:Voice_of_Luiz_In%C3%A1cio_Lula_da_Silva%2C_July_2025.mp3" rel="noopener">CanalGov</a></td><td><a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>No endorsement</h2>
+  <p>A credit here does not mean that a speaker, publisher or license holder is affiliated with Splatocracy, approved it or endorses it.</p>
+
+  <h2>Questions or corrections</h2>
+  <p>If a credit is wrong, or you have a concern about a voice, email <a href="mailto:hello@jocundo.com?subject=Splatocracy%20voice%20credits">hello@jocundo.com</a> and I will look into it.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <nav class="legal" aria-label="Legal and support">
+      <a href="/privacy.html">Privacy</a> &middot;
+      <a href="/terms.html">Terms</a> &middot;
+      <a href="/dmca.html">Copyright / DMCA</a> &middot;
+      <a href="/support.html">Support</a>
+    </nav>
+    &#169; 2026 Jocundo &middot; Ishan Karunaratne &middot; <a href="/">jocundo.com</a>
+  </div>
+</footer>
+</body>
+</html>

@@ -12,14 +12,16 @@
   <url><loc>https://jocundo.com/games/mothfall.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jocundo.com/games/tumbledown.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jocundo.com/games/tumbledown-duo.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jocundo.com/games/splatocracy.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jocundo.com/games/splatocracy-credits.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://jocundo.com/games/rimward.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jocundo.com/games/gobbin.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jocundo.com/games/kessler.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jocundo.com/games/quillball.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jocundo.com/games/barnswallow.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://jocundo.com/games/knead.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jocundo.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://jocundo.com/terms.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://jocundo.com/privacy.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://jocundo.com/terms.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://jocundo.com/dmca.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://jocundo.com/support.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
