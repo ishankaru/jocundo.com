@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Switchback: hop the trail, stomp the boulders | Jocundo</title>
-<meta name="description" content="A goat trots up an endless mountain switchback while boulders roll down to meet it.">
+<title>Switchback Rescue: climb the mountain, bring the kids home | Jocundo</title>
+<meta name="description" content="Switchback Rescue is a one-touch climbing game: lead a mountain goat up 25 trails, stomp the boulders and bring the lost kids home.">
 <link rel="canonical" href="https://jocundo.com/games/switchback.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jocundo.com/games/switchback.html">
-<meta property="og:title" content="Switchback &#8212; a Jocundo game">
-<meta property="og:description" content="hop the trail, stomp the boulders">
+<meta property="og:title" content="Switchback Rescue, a Jocundo game">
+<meta property="og:description" content="Switchback Rescue is a one-touch climbing game: lead a mountain goat up 25 trails, stomp the boulders and bring the lost kids home.">
 <meta property="og:image" content="https://jocundo.com/assets/og/switchback.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Switchback","description":"A goat trots up an endless mountain switchback while boulders roll down to meet it. Tap to hop. You can clear a boulder for a safe point, or land square on its top for a stomp worth far more. The greedy line is a chain of stomps you probably should not attempt.","image":"https://jocundo.com/assets/og/switchback.png","url":"https://jocundo.com/games/switchback.html","genre":"Arcade","gamePlatform":["iOS","Android"],"operatingSystem":["iOS","Android"],"applicationCategory":"Game","publisher":{"@type":"Organization","name":"Jocundo","url":"https://jocundo.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Switchback Rescue","description":"Switchback Rescue is a one-touch climbing game: lead a mountain goat up 25 trails, stomp the boulders and bring the lost kids home.","image":"https://jocundo.com/assets/og/switchback.png","url":"https://jocundo.com/games/switchback.html","genre":"Arcade","gamePlatform":["iOS","Android"],"operatingSystem":["iOS","Android"],"applicationCategory":"Game","publisher":{"@type":"Organization","name":"Jocundo","url":"https://jocundo.com/"},"dateModified":"2026-12-27"}</script>
 <style>
 @font-face{font-family:'Fredoka';src:url('/assets/fonts/fredoka.woff2') format('woff2');
   font-weight:400 700;font-style:normal;font-display:swap}
@@ -126,6 +126,8 @@ h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.02;
 .pill{font-family:var(--display);font-weight:600;font-size:var(--step-1);
   padding:.6rem 1.1rem;border-radius:999px;background:var(--surface);color:var(--ink);
   border:1px solid rgba(36,30,51,.12);display:inline-flex;gap:.5rem;align-items:center}
+a.pill.store{background:var(--ink);color:#fff;border-color:transparent;min-height:44px;transition:transform .28s cubic-bezier(.22,1,.36,1)}
+a.pill.store:hover{text-decoration:none;transform:translateY(-2px)}
 .pill .soon-tag{font-family:var(--body);font-weight:700;font-size:.8rem;color:var(--ink);
   background:rgba(var(--gold-rgb),.26);padding:.16rem .56rem;border-radius:999px;letter-spacing:.01em}
 .mailto{display:inline-block;font-family:var(--display);font-weight:600;
@@ -269,6 +271,20 @@ footer{background:var(--dark);color:var(--on-dark-soft);
   .tile{flex:1 1 132px;max-width:168px}
   .tile .hook{display:none}
 }
+
+/* ---------- pictures and facts ---------- */
+.ssec{padding:clamp(2.4rem,6vh,4.6rem) 0}
+.ssec h2{font-size:var(--step2);color:var(--ink);text-align:center}
+.ssec .narrow{max-width:760px;margin-inline:auto}
+.ssec .narrow p{margin-top:1rem}
+.note{color:var(--ink-soft);font-size:var(--step-1);text-align:center}
+.shots{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x proximity;padding:1.8rem 4vw 1.4rem;margin:0;list-style:none}
+.shots li{flex:none;width:min(240px,62vw);scroll-snap-align:center}
+.shots img{width:100%;height:auto;border-radius:20px;box-shadow:0 12px 26px -12px rgba(var(--shadow),.45)}
+.facts{width:100%;border-collapse:collapse;margin-top:1.6rem;font-size:var(--step-1)}
+.facts th,.facts td{text-align:left;vertical-align:top;padding:.7rem .4rem;border-bottom:1px solid rgba(36,30,51,.12)}
+.facts th{width:34%;font-family:var(--display);font-weight:600}
+.ssec .narrow a{text-decoration:underline}
 </style>
 </head>
 <body class="gpage" style="--accent:#5FAE45;--accent-rgb:95 174 69">
@@ -286,15 +302,15 @@ footer{background:var(--dark);color:var(--on-dark-soft);
     <div class="wrap ghero-grid">
       <div class="ghero-copy">
         <span class="gkicker">Jocundo game</span>
-        <h1>Switchback</h1>
-        <p class="gtag">hop the trail, stomp the boulders</p>
-        <p class="gwhat">A goat trots up an endless mountain switchback while boulders roll down to meet it. Tap to hop. You can clear a boulder for a safe point, or land square on its top for a stomp worth far more. The greedy line is a chain of stomps you probably should not attempt.</p>
-        <a class="mailto" href="mailto:hello@jocundo.com?subject=Tell%20me%20when%20Switchback%20launches">Get notified &#8594;</a>
+        <h1>Switchback Rescue</h1>
+        <p class="gtag">climb the mountain, bring the kids home</p>
+        <p class="gwhat">Switchback Rescue is a one-touch climbing game. The little ones are stranded all over the mountain and one patient goat is going up to fetch them. Tap to hop. Hopping a boulder saves you, but only a stomp saves the whole line of kids trotting behind you, so the brave choice is usually the right one.</p>
+        <a class="mailto" href="mailto:hello@jocundo.com?subject=Tell%20me%20when%20Switchback%20Rescue%20launches">Get notified &#8594;</a>
       </div>
       <div class="ghero-shot">
-        <div class="phone" data-game="switchback" data-name="Switchback" data-url="switchback" data-acc="5FAE45">
+        <div class="phone" data-game="switchback" data-name="Switchback Rescue" data-url="switchback" data-acc="5FAE45">
           <img class="poster" src="../assets/shots/switchback.webp" width="660" height="1173"
-               alt="Switchback gameplay: hop the trail, stomp the boulders">
+               alt="Switchback Rescue: the goat and a kid stomp up a zigzag mountain trail">
         </div>
       </div>
     </div>
@@ -304,11 +320,40 @@ footer{background:var(--dark);color:var(--on-dark-soft);
     <div class="wrap">
       <h2>How to play</h2>
       <ol class="steps">
-        <li><span class="n" aria-hidden="true">1</span><p>Tap anywhere to hop.</p></li>
-        <li><span class="n" aria-hidden="true">2</span><p>Clear a boulder for a safe point.</p></li>
-        <li><span class="n" aria-hidden="true">3</span><p>Land on its top to stomp it for more.</p></li>
+        <li><span class="n" aria-hidden="true">1</span><p>Tap to hop. The goat does the walking.</p></li>
+        <li><span class="n" aria-hidden="true">2</span><p>Pass a stranded kid and it joins the line behind you.</p></li>
+        <li><span class="n" aria-hidden="true">3</span><p>Land on boulders to break them before they reach the kids.</p></li>
       </ol>
-      <p class="gfeel">Every run ends on a stomp I did not need to go for. Every time.</p>
+      <p class="gfeel">You can always hop it. The kids behind you cannot.</p>
+    </div>
+  </section>
+
+  <section class="ssec">
+    <div class="wrap"><h2>Pictures from the game</h2></div>
+    <ul class="shots" tabindex="0" aria-label="Switchback Rescue pictures">
+      <li><img src="../assets/shots/switchback-1.webp" width="480" height="1040" loading="lazy" alt="A boulder comes down Clover Alp"></li>
+      <li><img src="../assets/shots/switchback-2.webp" width="480" height="1040" loading="lazy" alt="Three stomps in a row on Morningspire"></li>
+      <li><img src="../assets/shots/switchback-3.webp" width="480" height="1040" loading="lazy" alt="Crumblehorn at dusk"></li>
+      <li><img src="../assets/shots/switchback-4.webp" width="480" height="1040" loading="lazy" alt="Ice on the way to the top"></li>
+      <li><img src="../assets/shots/switchback-5.webp" width="480" height="1040" loading="lazy" alt="The goat leading rescued kids"></li>
+    </ul>
+  </section>
+
+  <section class="ssec">
+    <div class="wrap">
+      <div class="narrow">
+        <h2>Switchback Rescue at a glance</h2>
+        <table class="facts"><tbody>
+          <tr><th scope="row">Trails</th><td>25, on 5 mountains</td></tr>
+          <tr><th scope="row">Mountains</th><td>Clover Alp, Timber Ridge, Crumblehorn, Frostback, Morningspire</td></tr>
+          <tr><th scope="row">In the way</th><td>Boulders, rolling logs, growing snowballs, crumbling ledges, ice and wind</td></tr>
+          <tr><th scope="row">Endless mode</th><td>Endless Ridge</td></tr>
+          <tr><th scope="row">Controls</th><td>One finger, played upright</td></tr>
+          <tr><th scope="row">Made by</th><td>Ishan Karunaratne, Jocundo</td></tr>
+          <tr><th scope="row">Status</th><td>Coming to the App Store for iPhone and iPad</td></tr>
+        </tbody></table>
+        <p class="note">Figures from the current build of the game. Updated <time datetime="2026-12-27">December 27, 2026</time>.</p>
+      </div>
     </div>
   </section>
 
@@ -321,15 +366,15 @@ footer{background:var(--dark);color:var(--on-dark-soft);
 <a class="tile" href="bothhands-duo.html" style="animation-delay:0.06s" aria-label="BothHands Duo: two phones, one Wi-Fi duel"><span class="art"><img src="../assets/games/duo.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">BothHands Duo</span><span class="hook">two phones, one Wi-Fi duel</span></a>
 <a class="tile" href="skoosh.html" style="animation-delay:0.09s" aria-label="Skoosh!: boop meteors into each other"><span class="art"><img src="../assets/games/boop.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Skoosh!</span><span class="hook">boop meteors into each other</span></a>
 <a class="tile" href="shadowline.html" style="animation-delay:0.12s" aria-label="Shadowline: read your shadow to thread the gap"><span class="art"><img src="../assets/games/shadowline.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Shadowline</span><span class="hook">read your shadow to thread the gap</span></a>
-<a class="tile" href="overbird.html" style="animation-delay:0.15s" aria-label="Overbird: flap duels: the higher bird wins"><span class="art"><img src="../assets/games/overbird.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Overbird</span><span class="hook">flap duels: the higher bird wins</span></a>
-<a class="tile" href="softfall.html" style="animation-delay:0.18s" aria-label="Softfall: land gently or lose it all"><span class="art"><img src="../assets/games/featherfall.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Softfall</span><span class="hook">land gently or lose it all</span></a>
-<a class="tile" href="mothfall.html" style="animation-delay:0.21s" aria-label="Mothfall: weave a moth through the sparks"><span class="art"><img src="../assets/games/mothfall.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Mothfall</span><span class="hook">weave a moth through the sparks</span></a>
-<a class="tile" href="tumbledown.html" style="animation-delay:0.24s" aria-label="Tumbledown: two taps down a crumbling temple"><span class="art"><img src="../assets/games/tumbledown.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Tumbledown</span><span class="hook">two taps down a crumbling temple</span></a>
+<a class="tile" href="overbird.html" style="animation-delay:0.15s" aria-label="Overbird: nine skies, nine masters, one paper crane"><span class="art"><img src="../assets/games/overbird.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Overbird</span><span class="hook">nine skies, nine masters, one paper crane</span></a>
+<a class="tile" href="softfall.html" style="animation-delay:0.18s" aria-label="Softfall Express: fragile parcels, one jetpack, soft landings"><span class="art"><img src="../assets/games/featherfall.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Softfall Express</span><span class="hook">fragile parcels, one jetpack, soft landings</span></a>
+<a class="tile" href="mothfall.html" style="animation-delay:0.21s" aria-label="Mothfall: light the lamps, find every moth"><span class="art"><img src="../assets/games/mothfall.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Mothfall</span><span class="hook">light the lamps, find every moth</span></a>
+<a class="tile" href="tumbledown.html" style="animation-delay:0.24s" aria-label="Tumbledown: 24 levels down four collapsing temples"><span class="art"><img src="../assets/games/tumbledown.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Tumbledown</span><span class="hook">24 levels down four collapsing temples</span></a>
 <a class="tile" href="tumbledown-duo.html" style="animation-delay:0.27s" aria-label="Tumbledown Duo: race a friend down the mountain"><span class="art"><img src="../assets/games/tumbleduo.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Tumbledown Duo</span><span class="hook">race a friend down the mountain</span></a>
 <a class="tile" href="rimward.html" style="animation-delay:0.30s" aria-label="Rimward: orbit the rim of a glowing tide pool"><span class="art"><img src="../assets/games/rimward.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Rimward</span><span class="hook">orbit the rim of a glowing tide pool</span></a>
 <a class="tile" href="gobbin.html" style="animation-delay:0.33s" aria-label="Gobbin: route a hungry goblin past the knights"><span class="art"><img src="../assets/games/gobbin.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Gobbin</span><span class="hook">route a hungry goblin past the knights</span></a>
 <a class="tile" href="kessler.html" style="animation-delay:0.36s" aria-label="Kessler: one thruster, gravity, your own debris"><span class="art"><img src="../assets/games/kessler.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Kessler</span><span class="hook">one thruster, gravity, your own debris</span></a>
-<a class="tile" href="quillball.html" style="animation-delay:0.39s" aria-label="Quillball: draw ink, ricochet the ball"><span class="art"><img src="../assets/games/quillball.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Quillball</span><span class="hook">draw ink, ricochet the ball</span></a>
+<a class="tile" href="quillball.html" style="animation-delay:0.39s" aria-label="Quillball: draw a line, bounce the drop, paint the picture"><span class="art"><img src="../assets/games/quillball.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Quillball</span><span class="hook">draw a line, bounce the drop, paint the picture</span></a>
 <a class="tile" href="barnswallow.html" style="animation-delay:0.42s" aria-label="Barnswallow: your altitude is your aim"><span class="art"><img src="../assets/games/barnstorm.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Barnswallow</span><span class="hook">your altitude is your aim</span></a>
 <a class="tile" href="knead.html" style="animation-delay:0.45s" aria-label="Knead: squish, breathe, ride the wave"><span class="art"><img src="../assets/games/knead.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Knead</span><span class="hook">squish, breathe, ride the wave</span></a>
       </div>
@@ -338,10 +383,10 @@ footer{background:var(--dark);color:var(--on-dark-soft);
 
   <section class="soon">
     <div class="wrap">
-      <h2>Coming soon to your pocket.</h2>
-      <p>The games are heading to the App Store and Google Play, the first of many things. Want a nudge when they land?</p>
+      <h2>Coming to the App Store.</h2>
+      <p>The games are on their way to iPhone and iPad, with Google Play to follow. Apps already released are on my App Store page.</p>
       <div class="stores">
-        <span class="pill">App Store <span class="soon-tag">soon</span></span>
+        <a class="pill store" href="https://apps.apple.com/us/developer/ishan-karunaratne/id6802187509" rel="noopener">View my apps on the App Store</a>
         <span class="pill">Google Play <span class="soon-tag">soon</span></span>
       </div>
       <a class="mailto" href="mailto:hello@jocundo.com?subject=Tell%20me%20when%20Jocundo%20launches">Say hello &#8594;</a>
@@ -354,7 +399,7 @@ footer{background:var(--dark);color:var(--on-dark-soft);
     <div class="fbrand">
       <a class="flogo" href="/" aria-label="Jocundo, home">
         <img src="/assets/wordmark.png" width="1000" height="222" alt="Jocundo"></a>
-      <p class="ftag">Software, made joyful. An app studio, starting with games.</p>
+      <p class="ftag">Software, made joyful. Games and apps for iPhone and iPad.</p>
       <a class="fmail" href="mailto:hello@jocundo.com?subject=Hello%20Jocundo">hello@jocundo.com</a>
     </div>
     <div class="fcols">
@@ -364,11 +409,11 @@ footer{background:var(--dark);color:var(--on-dark-soft);
           <li><a href="/games/caboose.html">Caboose</a></li>
           <li><a href="/games/bothhands.html">BothHands</a></li>
           <li><a href="/games/bothhands-duo.html">BothHands Duo</a></li>
-          <li><a href="/games/switchback.html">Switchback</a></li>
+          <li><a href="/games/switchback.html">Switchback Rescue</a></li>
           <li><a href="/games/skoosh.html">Skoosh!</a></li>
           <li><a href="/games/shadowline.html">Shadowline</a></li>
           <li><a href="/games/overbird.html">Overbird</a></li>
-          <li><a href="/games/softfall.html">Softfall</a></li>
+          <li><a href="/games/softfall.html">Softfall Express</a></li>
           <li><a href="/games/mothfall.html">Mothfall</a></li>
           <li><a href="/games/tumbledown.html">Tumbledown</a></li>
           <li><a href="/games/tumbledown-duo.html">Tumbledown Duo</a></li>
