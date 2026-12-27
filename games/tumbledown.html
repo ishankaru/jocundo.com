@@ -271,6 +271,14 @@ footer{background:var(--dark);color:var(--on-dark-soft);
   .tile{flex:1 1 132px;max-width:168px}
   .tile .hook{display:none}
 }
+.ssec{padding:clamp(2.4rem,6vh,4.6rem) 0}
+.ssec h2{font-size:var(--step2);color:var(--ink);text-align:center}
+.shots{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x proximity;padding:1.8rem 4vw 1.4rem;margin:0;list-style:none}
+.shots li{flex:none;width:min(62vw,clamp(var(--m,240px),(100% - (var(--n) - 1)*1rem)/var(--n),380px));scroll-snap-align:center}
+@media (min-width:1200px){.shots{--m:215px}}
+.shots li:first-child{margin-left:auto}
+.shots li:last-child{margin-right:auto}
+.shots img{width:100%;height:auto;border-radius:20px;box-shadow:0 12px 26px -12px rgba(var(--shadow),.45)}
 </style>
 </head>
 <body class="gpage" style="--accent:#E0A93A;--accent-rgb:224 169 58">
@@ -312,6 +320,19 @@ footer{background:var(--dark);color:var(--on-dark-soft);
       </ol>
       <p class="gfeel">Stars unlock new hoppers. Every mode works offline.</p>
     </div>
+  </section>
+
+  <section class="ssec">
+    <div class="wrap"><h2>Pictures from the game</h2></div>
+    <ul class="shots" style="--n:7" tabindex="0" aria-label="Tumbledown pictures">
+      <li><img src="../assets/shots/tumbledown-1.webp" width="640" height="1387" loading="lazy" alt="A level in the Gold Vault, with a relic to collect"></li>
+      <li><img src="../assets/shots/tumbledown-2.webp" width="640" height="1387" loading="lazy" alt="The Cold Cistern, where the way down is hidden"></li>
+      <li><img src="../assets/shots/tumbledown-3.webp" width="640" height="1387" loading="lazy" alt="The Ember Core, where every tile you leave burns"></li>
+      <li><img src="../assets/shots/tumbledown-4.webp" width="640" height="1387" loading="lazy" alt="A race between two phones"></li>
+      <li><img src="../assets/shots/tumbledown-5.webp" width="640" height="1387" loading="lazy" alt="The Expedition map, 24 levels across four temples"></li>
+      <li><img src="../assets/shots/tumbledown-6.webp" width="640" height="1387" loading="lazy" alt="A cleared temple with three stars"></li>
+      <li><img src="../assets/shots/tumbledown-7.webp" width="640" height="1387" loading="lazy" alt="The title screen with Expedition, Endless and Versus"></li>
+    </ul>
   </section>
 
   <section class="gmore">

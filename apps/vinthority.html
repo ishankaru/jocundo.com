@@ -282,7 +282,10 @@ footer{background:var(--dark);color:var(--on-dark-soft);
   background:#141018;box-shadow:0 30px 60px -18px rgba(var(--accent-rgb),.5)}
 .note{color:var(--ink-soft);font-size:var(--step-1);text-align:center}
 .shots{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x proximity;padding:1.8rem 4vw 1.4rem;margin:0;list-style:none}
-.shots li{flex:none;width:min(240px,62vw);scroll-snap-align:center}
+.shots li{flex:none;width:min(62vw,clamp(var(--m,240px),(100% - (var(--n) - 1)*1rem)/var(--n),380px));scroll-snap-align:center}
+@media (min-width:1200px){.shots{--m:215px}}
+.shots li:first-child{margin-left:auto}
+.shots li:last-child{margin-right:auto}
 .shots img{width:100%;height:auto;border-radius:20px;box-shadow:0 12px 26px -12px rgba(var(--shadow),.45)}
 .perks{margin:1.4rem 0 0;padding-left:1.2rem;display:grid;gap:.6rem}
 .facts{width:100%;border-collapse:collapse;margin-top:1.6rem;font-size:var(--step-1)}
@@ -349,7 +352,7 @@ footer{background:var(--dark);color:var(--on-dark-soft);
 
   <section class="ssec" id="screenshots" style="padding-inline:0">
     <h2>A closer look.</h2>
-      <ul class="shots" tabindex="0" aria-label="Vinthority screenshots">
+      <ul class="shots" style="--n:10" tabindex="0" aria-label="Vinthority screenshots">
         <li><img src="../assets/vinthority/shot-1.webp" width="600" height="1304" loading="lazy" alt="A trouble code opened in the Vinthority app, with whether the car can still be driven and the common causes"></li>
         <li><img src="../assets/vinthority/shot-2.webp" width="600" height="1304" loading="lazy" alt="The My car screen warning that the codes were cleared recently, 38 miles ago"></li>
         <li><img src="../assets/vinthority/shot-3.webp" width="600" height="1304" loading="lazy" alt="A dashboard of chrome-ringed classic gauges on an iPhone"></li>
