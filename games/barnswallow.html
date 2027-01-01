@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Barnswallow: your altitude is your aim | Jocundo</title>
-<meta name="description" content="A little biplane skims low over patchwork farmland.">
+<title>Barnswallow: twelve farm shows, one red biplane | Jocundo</title>
+<meta name="description" content="Barnswallow is a one-thumb flying game about a red toy biplane that puts on twelve farm shows in a year, in time with a village band.">
 <link rel="canonical" href="https://jocundo.com/games/barnswallow.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jocundo.com/games/barnswallow.html">
-<meta property="og:title" content="Barnswallow &#8212; a Jocundo game">
-<meta property="og:description" content="your altitude is your aim">
-<meta property="og:image" content="https://jocundo.com/assets/og/barnstorm.png">
+<meta property="og:title" content="Barnswallow, a Jocundo game">
+<meta property="og:description" content="Barnswallow is a one-thumb flying game about a red toy biplane that puts on twelve farm shows in a year, in time with a village band.">
+<meta property="og:image" content="https://jocundo.com/assets/og/barnswallow.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Barnswallow","description":"A little biplane skims low over patchwork farmland. Hold to climb, release to sink, and your cork gun fires straight ahead at whatever height you are flying, so your altitude is your aim. Pop the tethered balloons, slip through the gaps in the barns, and stay clear of the turning windmills.","image":"https://jocundo.com/assets/og/barnstorm.png","url":"https://jocundo.com/games/barnswallow.html","genre":"Arcade","gamePlatform":["iOS","Android"],"operatingSystem":["iOS","Android"],"applicationCategory":"Game","publisher":{"@type":"Organization","name":"Jocundo","url":"https://jocundo.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Barnswallow","description":"Barnswallow is a one-thumb flying game about a red toy biplane that puts on twelve farm shows in a year, in time with a village band.","image":"https://jocundo.com/assets/og/barnswallow.png","url":"https://jocundo.com/games/barnswallow.html","genre":"Arcade","gamePlatform":["iOS","Android"],"operatingSystem":["iOS","Android"],"applicationCategory":"Game","publisher":{"@type":"Organization","name":"Jocundo","url":"https://jocundo.com/"},"dateModified":"2026-12-31"}</script>
 <style>
 @font-face{font-family:'Fredoka';src:url('/assets/fonts/fredoka.woff2') format('woff2');
   font-weight:400 700;font-style:normal;font-display:swap}
@@ -268,6 +268,23 @@ footer{background:var(--dark);color:var(--on-dark-soft);
   .gmore .grid{gap:.9rem}
   .gmore .tile .name{font-size:.88rem;line-height:1.2}
 }
+
+/* ---------- pictures and facts ---------- */
+.ssec{padding:clamp(1.6rem,4vw,3.6rem) 0}
+.ssec h2{font-size:var(--step2);color:var(--ink);text-align:center}
+.ssec .narrow{max-width:760px;margin-inline:auto}
+.ssec .narrow p{margin-top:1rem}
+.note{color:var(--ink-soft);font-size:var(--step-1);text-align:center}
+.shots{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x proximity;padding:1.1rem 4vw .6rem;margin:0;list-style:none}
+.shots li{flex:none;width:min(62vw,clamp(var(--m,240px),(100% - (var(--n) - 1)*1rem)/var(--n),380px));scroll-snap-align:center}
+@media (min-width:1200px){.shots{--m:215px}}
+.shots li:first-child{margin-left:auto}
+.shots li:last-child{margin-right:auto}
+.shots img{width:100%;height:auto;border-radius:20px;box-shadow:0 12px 26px -12px rgba(var(--shadow),.45)}
+.facts{width:100%;border-collapse:collapse;margin-top:1.6rem;font-size:var(--step-1)}
+.facts th,.facts td{text-align:left;vertical-align:top;padding:.7rem .4rem;border-bottom:1px solid rgba(36,30,51,.12)}
+.facts th{width:34%;font-family:var(--display);font-weight:600}
+.ssec .narrow a{text-decoration:underline}
 </style>
 </head>
 <body class="gpage" style="--accent:#7BA54A;--accent-rgb:123 165 74">
@@ -285,14 +302,14 @@ footer{background:var(--dark);color:var(--on-dark-soft);
     <div class="wrap ghero-grid">
       <div class="ghero-copy">
         <h1>Barnswallow</h1>
-        <p class="gtag">your altitude is your aim</p>
-        <p class="gwhat">A little biplane skims low over patchwork farmland. Hold to climb, release to sink, and your cork gun fires straight ahead at whatever height you are flying, so your altitude is your aim. Pop the tethered balloons, slip through the gaps in the barns, and stay clear of the turning windmills.</p>
+        <p class="gtag">twelve farm shows, one red biplane</p>
+        <p class="gwhat">Barnswallow is a one-thumb flying game. You fly a red toy biplane through twelve farm shows, from The First Furrow in March to First Snow in December, and the first three are free. A village band plays along and the corks fire on its beat, at whatever height you are flying, so your altitude is your aim. The swallows you gather copy your exact line.</p>
         <a class="mailto" href="mailto:hello@jocundo.com?subject=Tell%20me%20when%20Barnswallow%20launches">Get notified</a>
       </div>
       <div class="ghero-shot">
-        <div class="phone" data-game="barnstorm" data-name="Barnswallow" data-url="barnswallow" data-acc="7BA54A">
-          <img class="poster" src="../assets/shots/barnstorm.webp" width="660" height="1173"
-               alt="Barnswallow gameplay: your altitude is your aim">
+        <div class="phone" data-game="barnswallow" data-name="Barnswallow" data-url="barnswallow" data-acc="7BA54A">
+          <img class="poster" src="../assets/shots/barnswallow.webp" width="660" height="1173"
+               alt="Barnswallow: the red biplane and a string of balloons over the farm">
         </div>
       </div>
     </div>
@@ -302,11 +319,43 @@ footer{background:var(--dark);color:var(--on-dark-soft);
     <div class="wrap">
       <h2>How to play</h2>
       <ol class="steps">
-        <li><span class="n" aria-hidden="true">1</span><p>Hold to climb, release to sink.</p></li>
-        <li><span class="n" aria-hidden="true">2</span><p>Your gun fires level, so height is your aim.</p></li>
-        <li><span class="n" aria-hidden="true">3</span><p>Pop balloons; dodge barns and windmills.</p></li>
+        <li><span class="n" aria-hidden="true">1</span><p>Slide your thumb to fly. Flick sideways to roll.</p></li>
+        <li><span class="n" aria-hidden="true">2</span><p>Pop whole strings of balloons. Your altitude is your aim.</p></li>
+        <li><span class="n" aria-hidden="true">3</span><p>Fly through the barns to gather swallows, then lead them through the hoops.</p></li>
       </ol>
-      <p class="gfeel">Aiming and moving are the same action. That is the whole puzzle.</p>
+      <p class="gfeel">Every show has its own trick, and the band speeds up with you.</p>
+    </div>
+  </section>
+
+  <section class="ssec">
+    <div class="wrap"><h2>Pictures from the game</h2></div>
+    <ul class="shots" style="--n:6" tabindex="0" aria-label="Barnswallow pictures">
+      <li><img src="../assets/shots/barnswallow-1.webp" width="640" height="1387" loading="lazy" alt="The red biplane flying in through the barn doors, swallows behind it"></li>
+      <li><img src="../assets/shots/barnswallow-2.webp" width="640" height="1387" loading="lazy" alt="A roll through a ring of blue balloons"></li>
+      <li><img src="../assets/shots/barnswallow-3.webp" width="640" height="1387" loading="lazy" alt="A flock of swallows following the biplane through a hoop"></li>
+      <li><img src="../assets/shots/barnswallow-4.webp" width="640" height="1387" loading="lazy" alt="Slipping past the turning sails of a windmill"></li>
+      <li><img src="../assets/shots/barnswallow-5.webp" width="640" height="1387" loading="lazy" alt="Popping paper lanterns inside a covered bridge at night"></li>
+      <li><img src="../assets/shots/barnswallow-6.webp" width="640" height="1387" loading="lazy" alt="The Shed: eight paints, propellers and corks opened by rosettes"></li>
+    </ul>
+  </section>
+
+  <section class="ssec">
+    <div class="wrap">
+      <div class="narrow">
+        <h2>Barnswallow at a glance</h2>
+        <table class="facts"><tbody>
+          <tr><th scope="row">Shows</th><td>12, one farming year from March to December</td></tr>
+          <tr><th scope="row">Prizes</th><td>A third, second or first prize rosette for every show</td></tr>
+          <tr><th scope="row">Endless mode</th><td>Open Country, with a new road every day</td></tr>
+          <tr><th scope="row">In the shed</th><td>8 paints, 3 propellers and 3 kinds of corks, opened by winning rosettes</td></tr>
+          <tr><th scope="row">Controls</th><td>One thumb, played upright</td></tr>
+          <tr><th scope="row">Made by</th><td>Ishan Karunaratne, Jocundo</td></tr>
+          <tr><th scope="row">Languages</th><td>English, German, French, Spanish, Italian, Dutch, Polish and Portuguese</td></tr>
+          <tr><th scope="row">Price</th><td>The first three shows are free. One in-app purchase opens the other nine and Open Country.</td></tr>
+          <tr><th scope="row">Status</th><td>Coming to the App Store for iPhone and iPad</td></tr>
+        </tbody></table>
+        <p class="note">Figures from the current build of the game. Updated <time datetime="2026-12-31">December 31, 2026</time>.</p>
+      </div>
     </div>
   </section>
 
@@ -317,7 +366,7 @@ footer{background:var(--dark);color:var(--on-dark-soft);
 <a class="tile" href="bothhands.html" style="animation-delay:0.00s" aria-label="BothHands: one ball, two paddles, both of them you"><span class="art"><img src="../assets/games/ambi.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">BothHands</span><span class="hook">one ball, two paddles, both of them you</span></a>
 <a class="tile" href="bothhands-duo.html" style="animation-delay:0.03s" aria-label="BothHands Duo: two phones, one Wi-Fi duel"><span class="art"><img src="../assets/games/duo.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">BothHands Duo</span><span class="hook">two phones, one Wi-Fi duel</span></a>
 <a class="tile" href="switchback.html" style="animation-delay:0.06s" aria-label="Switchback Rescue: climb the mountain, bring the kids home"><span class="art"><img src="../assets/games/switchback.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Switchback Rescue</span><span class="hook">climb the mountain, bring the kids home</span></a>
-<a class="tile" href="shadowline.html" style="animation-delay:0.09s" aria-label="Shadowline: read your shadow to thread the gap"><span class="art"><img src="../assets/games/shadowline.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Shadowline</span><span class="hook">read your shadow to thread the gap</span></a>
+<a class="tile" href="shadowline.html" style="animation-delay:0.09s" aria-label="Shadowline: one letter, one town, one long day"><span class="art"><img src="../assets/games/shadowline.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Shadowline</span><span class="hook">one letter, one town, one long day</span></a>
 <a class="tile" href="overbird.html" style="animation-delay:0.12s" aria-label="Overbird: nine skies, nine masters, one paper crane"><span class="art"><img src="../assets/games/overbird.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Overbird</span><span class="hook">nine skies, nine masters, one paper crane</span></a>
 <a class="tile" href="softfall.html" style="animation-delay:0.15s" aria-label="Softfall Express: fragile parcels, one jetpack, soft landings"><span class="art"><img src="../assets/games/featherfall.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Softfall Express</span><span class="hook">fragile parcels, one jetpack, soft landings</span></a>
 <a class="tile" href="mothfall.html" style="animation-delay:0.18s" aria-label="Mothfall: light the lamps, find every moth"><span class="art"><img src="../assets/games/mothfall.png" alt="" width="320" height="320" loading="lazy"></span><span class="name">Mothfall</span><span class="hook">light the lamps, find every moth</span></a>
